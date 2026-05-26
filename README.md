@@ -1,5 +1,4 @@
-# Pull-Up Activity Classification — Computer Vision Assignment
-
+# Pull-Up Activity Classification Computer Vision
 Human pose estimation and pull-up activity classification using MediaPipe and OpenCV.
 
 **Student:** Hussain | DUET, Karachi  
